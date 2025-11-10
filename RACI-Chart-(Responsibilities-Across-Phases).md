@@ -2,7 +2,7 @@
 - **Adam** – Business Owner (Client)  
 - **Data Analyst** – To be hired by Client  
 - **Ashu** – Product & Client Liaison  
-- **You** – Solution Architect  
+- **Ishu** – Solution Architect  
 - **Developers** – Engineering Team (to be added in Phase 2–3)
 
 ---
@@ -47,7 +47,7 @@
 ## **Interpretation / Clarity Points**
 
 - **Data Analyst is the operational bridge** between the clinic and the development team.
-- **You** maintain architectural direction and ensure the solution is extensible.
+- **Ishu** maintain architectural direction and ensure the solution is extensible.
 - **Ashu** ensures clarity of needs, feedback alignment, and relationship health.
 - **Developers** focus only on building — not figuring out meaning or context.
 - **Adam's role stays intentionally lightweight**, primarily strategic and approval-based.
