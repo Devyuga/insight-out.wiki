@@ -15,7 +15,7 @@ To design and deliver a **clinic-specific data insights and reporting solution**
 | **Adam (Business Owner)** | Client | Strategic direction, business priorities, final approvals | Limited & periodic (~2 hrs/week) |
 | **Data Analyst (to be hired by client)** | Client | Understand workflows, interpret data, assist in defining insights, validate dashboards | Moderate (~15–20 hrs/week initially) |
 | **Ashu (Product & Client Liaison)** | Development Team | Primary communication with client, requirements clarity, vision alignment | ~5–8 hrs/week |
-| **You (Solution Architect)** | Development Team | System architecture, data modeling approach, high-level design, milestone planning, periodic reviews | ~8–12 hrs/week |
+| **Ishu (Solution Architect)** | Development Team | System architecture, data modeling approach, high-level design, milestone planning, periodic reviews | ~8–12 hrs/week |
 | **Engineering Team (to be hired as needed)** | Development Team | Implementation of data processing, dashboards, integrations | Variable (~1–2 full-time developers, phased) |
 
 > Note: The **data analyst plays a dual role**:  
@@ -27,9 +27,9 @@ To design and deliver a **clinic-specific data insights and reporting solution**
 
 | Phase | Duration | Goal | Who Leads | Expected Client Involvement |
 |---|---|---|---|---|
-| **Phase 1 — Discovery & Understanding** | 2–3 weeks | Map business workflows, reporting needs & define data sources | Ashu + Data Analyst + You | Weekly check-ins with Adam (light) |
-| **Phase 2 — Data Modeling & Insight Definition** | 3–4 weeks | Structure data into insight-ready schema & define first dashboard set | You + Data Analyst | Analyst collaborates closely; Adam reviews outputs |
-| **Phase 3 — POC Dashboard Development** | 4–6 weeks | Build dashboards & insight views for agreed use cases | Engineering Team + You (design) | Weekly demos; Analyst provides validation |
+| **Phase 1 — Discovery & Understanding** | 2–3 weeks | Map business workflows, reporting needs & define data sources | Ashu + Data Analyst + Ishu | Weekly check-ins with Adam (light) |
+| **Phase 2 — Data Modeling & Insight Definition** | 3–4 weeks | Structure data into insight-ready schema & define first dashboard set | Ishu + Data Analyst | Analyst collaborates closely; Adam reviews outputs |
+| **Phase 3 — POC Dashboard Development** | 4–6 weeks | Build dashboards & insight views for agreed use cases | Engineering Team + Ishu (design) | Weekly demos; Analyst provides validation |
 | **Phase 4 — Iteration & Refinement** | 3–6 weeks | Improve UX, adjust metrics, add missing insights | Engineering Team + Analyst | Feedback loop with Adam every 2 weeks |
 | **Phase 5 — Stabilization & Clinic Deployment** | 2–3 weeks | Deploy working system, train staff, monitor usage | Development Team | Adam + Key clinic staff for onboarding |
 
@@ -64,8 +64,8 @@ This is by design to **keep scope controlled**.
 |---|---|---|---|
 | Client Representative | Adam | Needs proxy | **Hire Data Analyst** |
 | Product Vision & Client Communication | Ashu | Good | No change |
-| Solution Architecture & Technical Strategy | You | Good | No change |
-| Engineering / Build Capacity | Partial (you) | Requires sustainable execution capacity | **Hire 1–2 developers** (contract or part-time) |
+| Solution Architecture & Technical Strategy | Ishu | Good | No change |
+| Engineering / Build Capacity | Partial (Ishu) | Requires sustainable execution capacity | **Hire 1–2 developers** (contract or part-time) |
 
 **Ideal engineering hiring approach:**  
 - Start with **1 developer full-time** in Phase 2.
@@ -80,7 +80,7 @@ This is by design to **keep scope controlled**.
 | Adam | 1–2 hours (review + direction) |
 | Data Analyst | 15–20 hours initially, 8–12 hours later |
 | Ashu | 5–8 hours |
-| You (Architect) | 8–12 hours |
+| Ishu (Architect) | 8–12 hours |
 | Developer(s) | 30–40 hours each |
 
 ---
