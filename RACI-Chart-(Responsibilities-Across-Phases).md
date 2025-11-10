@@ -9,7 +9,7 @@
 
 ### **RACI Matrix Table**
 
-| Project Activity / Phase | Adam (Client) | Data Analyst | Ashu (Liaison) | You (Architect) | Developers |
+| Project Activity / Phase | Adam (Client) | Data Analyst | Ashu (Liaison) | Ishu (Architect) | Developers |
 |---|:---:|:---:|:---:|:---:|:---:|
 | **Phase 1: Discovery & Workflow Understanding** | C | R | A | A | - |
 | Define business goals & success metrics | A | C | R | C | - |
