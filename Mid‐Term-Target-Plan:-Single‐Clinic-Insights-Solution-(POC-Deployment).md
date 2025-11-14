@@ -85,19 +85,7 @@ This is by design to **keep scope controlled**.
 
 ---
 
-### **7. Cost Estimate (High-Level)**
-
-| Cost Component | Estimate (per month) | Notes |
-|---|---|---|
-| Data Analyst (client side) | $2,500 – $6,000 | Depending on expertise level |
-| Developer (full-time) | $2,000 – $6,000 | Based on region & experience |
-| Architect & Product Oversight | ~Part of existing leadership cost | No additional hiring |
-
-**Total monthly estimated: $5,000 – $12,000** depending on hiring choices.
-
----
-
-### **8. Engagement Model**
+### **7. Engagement Model**
 
 - Weekly development demo call
 - Analyst acts as **daily bridge** between clinic workflows and dev team
@@ -106,7 +94,7 @@ This is by design to **keep scope controlled**.
 
 ---
 
-### **9. Risks & Mitigation**
+### **8. Risks & Mitigation**
 
 | Risk | Impact | Mitigation Strategy |
 |---|---|---|
@@ -116,7 +104,7 @@ This is by design to **keep scope controlled**.
 
 ---
 
-### **10. Expected Outcomes**
+### **9. Expected Outcomes**
 
 - The clinic receives **real, usable dashboards** that improve decision-making.
 - We gain **deep operational and workflow understanding**.
